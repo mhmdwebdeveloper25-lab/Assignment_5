@@ -98,3 +98,13 @@ BEGIN
     WHERE department = department_name;
 END$
 DELIMITER ;
+
+-- n
+DELIMITER $
+CREATE PROCEDURE GetEmployeesBySalary(IN salary_amount INT)
+BEGIN
+	SELECT emp_name
+    FROM employees
+    WHERE salary > salary_amount;
+END$
+DELIMITER ;
