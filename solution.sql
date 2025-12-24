@@ -59,3 +59,9 @@ UNION
 SELECT emp_name
 FROM employees
 WHERE city = "Beqaa";
+
+-- h
+SELECT e1.emp_name, e2.emp_name
+FROM employees as e1 
+INNER JOIN employees as e2
+ON e2.emp_id = e1.manager_id;
