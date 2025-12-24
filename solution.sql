@@ -34,3 +34,9 @@ AND department = "IT" OR department = "HR";
 SELECT emp_name
 FROM employees
 WHERE emp_name LIKE "H%";
+
+-- d
+SELECT emp_name, salary
+FROM employees
+ORDER BY salary DESC
+LIMIT 3;
