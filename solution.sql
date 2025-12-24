@@ -45,3 +45,8 @@ LIMIT 3;
 SELECT department, SUM(salary) AS total_salary_paid
 FROM employees 
 GROUP BY department;
+
+-- f
+SELECT department, SUM(salary) AS total_salary_paid
+FROM employees 
+GROUP BY department WITH ROLLUP;
