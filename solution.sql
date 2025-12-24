@@ -19,3 +19,7 @@ VALUES("Noor", "HR", 50000, 3, "Beirut"),
       ("Ali", "IT", 80000, NULL, "Tripoli"),
       ("Mouhammad", "Sales", 45000, 6, "Saida"),
       ("Zayn", "Sales", 65000, NULL, "Beqaa");
+
+-- a
+SELECT DISTINCT department
+FROM employees;
