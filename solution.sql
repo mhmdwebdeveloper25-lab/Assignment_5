@@ -1,3 +1,4 @@
+
 -- 1
 CREATE DATABASE company_db;
 
