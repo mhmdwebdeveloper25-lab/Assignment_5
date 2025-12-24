@@ -40,3 +40,8 @@ SELECT emp_name, salary
 FROM employees
 ORDER BY salary DESC
 LIMIT 3;
+
+-- e
+SELECT department, SUM(salary) AS total_salary_paid
+FROM employees 
+GROUP BY department;
