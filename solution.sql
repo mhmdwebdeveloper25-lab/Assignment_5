@@ -10,3 +10,12 @@ CREATE TABLE employees(
     manager_id INT,
     city VARCHAR(30)
 );
+
+-- 3
+INSERT INTO employees(emp_name, department, salary, manager_id, city)
+VALUES("Noor", "HR", 50000, 3, "Beirut"),
+      ("Hassan", "IT", 60000, 4, "Baalback"),
+      ("Hady", "HR", 70000, NULL, "Beirut"),
+      ("Ali", "IT", 80000, NULL, "Tripoli"),
+      ("Mouhammad", "Sales", 45000, 6, "Saida"),
+      ("Zayn", "Sales", 65000, NULL, "Beqaa");
