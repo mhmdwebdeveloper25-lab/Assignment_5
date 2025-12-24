@@ -50,3 +50,12 @@ GROUP BY department;
 SELECT department, SUM(salary) AS total_salary_paid
 FROM employees 
 GROUP BY department WITH ROLLUP;
+
+-- g
+SELECT emp_name
+FROM employees
+WHERE city = "Beirut"
+UNION
+SELECT emp_name
+FROM employees
+WHERE city = "Beqaa";
