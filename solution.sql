@@ -29,3 +29,8 @@ SELECT emp_name, salary
 FROM employees
 WHERE salary > 50000 
 AND department = "IT" OR department = "HR";
+
+-- c
+SELECT emp_name
+FROM employees
+WHERE emp_name LIKE "H%";
