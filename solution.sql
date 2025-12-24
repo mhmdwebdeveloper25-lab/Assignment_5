@@ -70,3 +70,9 @@ ON e2.emp_id = e1.manager_id;
 SELECT emp_name 
 FROM employees 
 WHERE salary > (SELECT AVG(salary) FROM employees);
+
+-- j
+CREATE VIEW IT_Employee AS
+SELECT emp_name, department, salary
+FROM employees
+WHERE department = "IT";
