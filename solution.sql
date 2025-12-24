@@ -80,3 +80,11 @@ WHERE department = "IT";
 -- k
 SELECT * 
 FROM it_employee;
+
+-- l
+DELIMITER $
+CREATE PROCEDURE GetAllEmployees()
+BEGIN
+	SELECT * FROM employees;
+END$
+DELIMITER ;
