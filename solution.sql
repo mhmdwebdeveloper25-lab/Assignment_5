@@ -76,3 +76,7 @@ CREATE VIEW IT_Employee AS
 SELECT emp_name, department, salary
 FROM employees
 WHERE department = "IT";
+
+-- k
+SELECT * 
+FROM it_employee;
