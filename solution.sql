@@ -23,3 +23,9 @@ VALUES("Noor", "HR", 50000, 3, "Beirut"),
 -- a
 SELECT DISTINCT department
 FROM employees;
+
+-- b
+SELECT emp_name, salary
+FROM employees
+WHERE salary > 50000 
+AND department = "IT" OR department = "HR";
