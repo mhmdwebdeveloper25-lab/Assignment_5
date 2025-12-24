@@ -88,3 +88,13 @@ BEGIN
 	SELECT * FROM employees;
 END$
 DELIMITER ;
+
+-- m
+DELIMITER $
+CREATE PROCEDURE GetEmployeesByDepartment(IN department_name VARCHAR(10))
+BEGIN
+	SELECT emp_name
+    FROM employees
+    WHERE department = department_name;
+END$
+DELIMITER ;
